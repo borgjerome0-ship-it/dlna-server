@@ -13646,3 +13646,2399 @@ CACHE-CONTROL: max-age=1800
 LOCATION: http://192.168.0.173:8200/description.xml
 
 
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: urn:samsung.com:device:RemoteControlReceiver:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::urn:samsung.com:device:RemoteControlReceiver:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: urn:samsung.com:service:MultiScreenService:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::urn:samsung.com:service:MultiScreenService:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: urn:samsung.com:device:RemoteControlReceiver:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::urn:samsung.com:device:RemoteControlReceiver:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:14 GMT
+LOCATION: http://192.168.0.132:7676/rcr/
+NT: urn:samsung.com:service:MultiScreenService:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5eb43ee2-f739-46ab-b52d-1cf3a38bb2cc::urn:samsung.com:service:MultiScreenService:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: urn:dial-multiscreen-org:device:dialreceiver:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::urn:dial-multiscreen-org:device:dialreceiver:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: urn:dial-multiscreen-org:service:dial:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::urn:dial-multiscreen-org:service:dial:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: urn:dial-multiscreen-org:device:dialreceiver:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::urn:dial-multiscreen-org:device:dialreceiver:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:15 GMT
+LOCATION: http://192.168.0.132:7678/nservice/
+NT: urn:dial-multiscreen-org:service:dial:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:5fff351b-f499-40ba-88d4-cef732a6a95a::urn:dial-multiscreen-org:service:dial:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: urn:samsung.com:device:MainTVServer2:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::urn:samsung.com:device:MainTVServer2:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: urn:samsung.com:service:MainTVAgent2:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::urn:samsung.com:service:MainTVAgent2:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: urn:samsung.com:device:MainTVServer2:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::urn:samsung.com:device:MainTVServer2:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:17 GMT
+LOCATION: http://192.168.0.132:7677/MainTVServer2/
+NT: urn:samsung.com:service:MainTVAgent2:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:c1fd12b2-d954-4dba-9e92-a697e1558fb4::urn:samsung.com:service:MainTVAgent2:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:device:MediaRenderer:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:device:MediaRenderer:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:RenderingControl:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:RenderingControl:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:ConnectionManager:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:ConnectionManager:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:AVTransport:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:AVTransport:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: upnp:rootdevice
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::upnp:rootdevice
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:device:MediaRenderer:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:device:MediaRenderer:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:RenderingControl:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:RenderingControl:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:ConnectionManager:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:ConnectionManager:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=1800
+DATE: Thu, 24 Dec 2026 06:45:28 GMT
+LOCATION: http://192.168.0.132:9197/dmr
+NT: urn:schemas-upnp-org:service:AVTransport:1
+NTS: ssdp:alive
+SERVER: SHP, UPnP/1.0, Samsung UPnP SDK/1.0
+USN: uuid:e6805a67-8ccd-4df4-a88f-1306ef5f3c05::urn:schemas-upnp-org:service:AVTransport:1
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANIPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANIPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e8::urn:schemas-upnp-org:device:WANDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:WANConnectionDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:device:WANConnectionDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:device:InternetGatewayDevice:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:device:InternetGatewayDevice:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: upnp:rootdevice
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::upnp:rootdevice
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:WANPPPConnection:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e9::urn:schemas-upnp-org:service:WANPPPConnection:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+CACHE-CONTROL: max-age=60
+LOCATION: http://192.168.0.1:1900/urdar/rootDesc.xml
+SERVER: TP-LINK/TP-LINK UPnP/1.1 MiniUPnPd/2.2.2
+NT: urn:schemas-upnp-org:service:Layer3Forwarding:1
+USN: uuid:386a40d6-3619-433f-ba10-0425a8eed6e7::urn:schemas-upnp-org:service:Layer3Forwarding:1
+NTS: ssdp:alive
+OPT: "http://schemas.upnp.org/upnp/1/0/"; ns=01
+01-NLS: 1758988972
+BOOTID.UPNP.ORG: 1758988972
+CONFIGID.UPNP.ORG: 1337
+
+
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
