@@ -3,7 +3,7 @@ import { getLocalIP } from "../utils/common";
 
 export const SSDP_ADDRESS = "239.255.255.250";
 export const SSDP_PORT = 1900;
-export const HTTP_PORT = process.env.HTTP_PORT ?? 3000;
+export const HTTP_PORT = process.env.HTTP_PORT ?? 8200;
 export const DLNA_DEVICE_TYPE = "urn:schemas-upnp-org:device:MediaServer:1";
 export const SERVER_NAME = process.env.SERVER_NAME ?? "Generic DLNA Server";
 export const MANUFACTURER = "Dhruv Chaudhary";
