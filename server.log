@@ -21990,3 +21990,25 @@ BOOTID.UPNP.ORG: 1758988972
 CONFIGID.UPNP.ORG: 1337
 
 
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: upnp:rootdevice
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::upnp:rootdevice
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
+Received SSDP message: NOTIFY * HTTP/1.1
+HOST: 239.255.255.250:1900
+NT: urn:schemas-upnp-org:device:MediaServer:1
+NTS: ssdp:alive
+USN: uuid:e08b712a-c2f2-4450-a11e-7edc80536b96::urn:schemas-upnp-org:device:MediaServer:1
+SERVER: Generic DLNA Server
+CACHE-CONTROL: max-age=1800
+LOCATION: http://192.168.0.173:8200/description.xml
+
+
