@@ -1,0 +1,18 @@
+SSDP listener started
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+16 |   return new Response(xml, {
+17 |     headers: { "Content-Type": "application/xml" },
+18 |   });
+19 | }
+20 | 
+21 | const server = Bun.serve({
+                        ^
+error: Failed to start server. Is port 8200 in use?
+ syscall: "listen",
+   errno: 0,
+    code: "EADDRINUSE"
+
+      at C:\Users\Jerom\TV-IPTV\dlna-server\index.ts:21:20
+
+Bun v1.4.5 (Windows x64)
