@@ -2,7 +2,7 @@ import fs from "fs-extra";
 import path from "path";
 import mime from "mime";
 
-const SUPPORTED_MIME_TYPES = ["video/mp4"];
+const SUPPORTED_MIME_TYPES = ["video/mp4", "application/x-mpegURL", "video/x-mpegURL"];
 
 export function scanMedia(mediaDir: string) {
   const files = fs
