@@ -1,0 +1,20 @@
+SSDP listener started
+Sent SSDP NOTIFY
+Sent device-specific SSDP NOTIFY
+4 | 
+5 | const SUPPORTED_MIME_TYPES = ["video/mp4"];
+6 | 
+7 | export function scanMedia(mediaDir: string) {
+8 |   const files = fs
+9 |     .readdirSync(mediaDir, { withFileTypes: true, recursive: true })
+         ^
+ENOENT: no such file or directory, scandir 'C:\Users\Jerom\TV-IPTV\dlna-server\media'
+    path: "C:\\Users\\Jerom\\TV-IPTV\\dlna-server\\media",
+ syscall: "scandir",
+   errno: -4058,
+    code: "ENOENT"
+
+      at scanMedia (C:\Users\Jerom\TV-IPTV\dlna-server\lib\scanner.ts:9:6)
+      at C:\Users\Jerom\TV-IPTV\dlna-server\index.ts:13:20
+
+Bun v1.4.5 (Windows x64)
